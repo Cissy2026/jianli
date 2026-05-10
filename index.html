@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王乐天（Aida）- 资深质量管理顾问 | 15年+跨领域经验</title>
+    <meta name="description" content="王乐天（Aida）- 质量管理顾问，爱奕达信息科技创始人。15年+跨行业质量管理经验，擅长ISO9001/IATF16949体系搭建、流程优化与质量文化建设。">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f172a',
+                        secondary: '#1e293b',
+                        accent: '#d97706',
+                        accentLight: '#f59e0b',
+                        accentDark: '#b45309',
+                        soft: '#f8fafc',
+                        muted: '#64748b'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans SC', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', 'Noto Sans SC', sans-serif; }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes fadeInRight {
+            from { opacity: 0; transform: translateX(30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(217, 119, 6, 0.4); }
+            50% { box-shadow: 0 0 0 15px rgba(217, 119, 6, 0); }
+        }
+        @keyframes countUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .animate-delay-1 { transition-delay: 0.1s; }
+        .animate-delay-2 { transition-delay: 0.2s; }
+        .animate-delay-3 { transition-delay: 0.3s; }
+        .animate-delay-4 { transition-delay: 0.4s; }
+
+        /* Timeline */
+        .timeline-line {
+            position: absolute;
+            left: 24px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #d97706, #f59e0b, #d97706);
+        }
+        @media (min-width: 768px) {
+            .timeline-line { left: 50%; transform: translateX(-1px); }
+        }
+
+        /* Skill bar animation */
+        .skill-bar-fill {
+            width: 0;
+            transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .skill-bar-fill.active {
+            width: var(--target-width);
+        }
+
+        /* Card hover effects */
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Navigation active indicator */
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #d97706;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Photo frame */
+        .photo-frame {
+            position: relative;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        .photo-frame::before {
+            content: '';
+            position: absolute;
+            inset: -3px;
+            border-radius: 1.1rem;
+            background: linear-gradient(135deg, #d97706, #f59e0b, #d97706);
+            z-index: -1;
+        }
+
+        /* Badge styles */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        /* Stats counter */
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            line-height: 1;
+            background: linear-gradient(135deg, #d97706, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Print styles */
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white; }
+            .animate-on-scroll { opacity: 1 !important; transform: none !important; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-700 antialiased">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-slate-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="#hero" class="text-lg font-bold text-primary tracking-tight">
+                    <span class="text-accent">Aida</span>.Profile
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="nav-link text-sm font-medium text-slate-600 hover:text-primary">关于我</a>
+                    <a href="#capabilities" class="nav-link text-sm font-medium text-slate-600 hover:text-primary">核心能力</a>
+                    <a href="#experience" class="nav-link text-sm font-medium text-slate-600 hover:text-primary">工作经历</a>
+                    <a href="#skills" class="nav-link text-sm font-medium text-slate-600 hover:text-primary">专业技能</a>
+                    <a href="#certifications" class="nav-link text-sm font-medium text-slate-600 hover:text-primary">核心资质</a>
+                    <a href="#contact" class="nav-link text-sm font-medium text-slate-600 hover:text-primary">联系我</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+                    <i class="fas fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100">
+            <div class="px-4 py-3 space-y-1">
+                <a href="#about" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-primary">关于我</a>
+                <a href="#capabilities" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-primary">核心能力</a>
+                <a href="#experience" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-primary">工作经历</a>
+                <a href="#skills" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-primary">专业技能</a>
+                <a href="#certifications" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-primary">核心资质</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-primary">联系我</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-16 overflow-hidden">
+        <!-- Background decoration -->
+        <div class="absolute inset-0 -z-10">
+            <div class="absolute top-20 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 left-0 w-72 h-72 bg-blue-500/5 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Left: Text Content -->
+                <div class="order-2 lg:order-1">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-sm font-semibold mb-6">
+                        <i class="fas fa-award text-xs"></i>
+                        <span>国际注册质量总监 / 六西格玛黑带</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-primary leading-tight mb-4">
+                        王乐天 <span class="text-accent">(Aida)</span>
+                    </h1>
+                    <p class="text-xl text-slate-500 font-medium mb-6">
+                        质量管理顾问 | 爱奕达信息科技创始人
+                    </p>
+                    <p class="text-base text-slate-600 leading-relaxed mb-8 max-w-xl">
+                        资深质量管理专家，15+年跨行业质量管理经验（通信/汽车电子/芯片/高端制造）。
+                        浙江大学理工科硕士，擅长从0到1搭建全流程质量管理体系，
+                        注重质量工作的实效性与人员体验，推动质量文化真正融入日常运营。
+                    </p>
+
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-6 mb-8">
+                        <div>
+                            <div class="stat-number" data-target="15">0</div>
+                            <div class="text-sm text-slate-500 mt-1">年质量管理经验</div>
+                        </div>
+                        <div>
+                            <div class="stat-number" data-target="7">0</div>
+                            <div class="text-sm text-slate-500 mt-1">家企业服务经历</div>
+                        </div>
+                        <div>
+                            <div class="stat-number" data-target="9">0</div>
+                            <div class="text-sm text-slate-500 mt-1">项专业资质认证</div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#experience" class="inline-flex items-center gap-2 px-6 py-3 bg-accent hover:bg-accentDark text-white font-semibold rounded-lg transition-colors shadow-lg shadow-accent/25">
+                            <span>查看工作经历</span>
+                            <i class="fas fa-arrow-down text-sm"></i>
+                        </a>
+                        <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 bg-white border-2 border-slate-200 hover:border-accent text-slate-700 hover:text-accent font-semibold rounded-lg transition-colors">
+                            <i class="fas fa-envelope text-sm"></i>
+                            <span>联系我</span>
+                        </a>
+                    </div>
+
+                    <!-- Language badges -->
+                    <div class="flex items-center gap-3 mt-8">
+                        <span class="text-sm text-slate-400">语言能力：</span>
+                        <span class="badge bg-primary text-white"><i class="fas fa-language"></i> 中文（母语）</span>
+                        <span class="badge bg-blue-600 text-white"><i class="fas fa-globe"></i> 英文（工作语言）</span>
+                    </div>
+                </div>
+
+                <!-- Right: Photo -->
+                <div class="order-1 lg:order-2 flex justify-center lg:justify-end">
+                    <div class="relative">
+                        <div class="photo-frame w-72 h-72 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
+                            <!-- Placeholder for personal photo -->
+                            <img src="image.png" alt="王乐天（Aida）个人照片" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-full bg-gradient-to-br from-slate-100 to-slate-200 flex items-center justify-center\'><div class=\'text-center\'><i class=\'fas fa-user-circle text-8xl text-slate-300 mb-4\'></i><p class=\'text-slate-400 text-sm\'>请添加 image.png</p></div></div>';">
+                        </div>
+                        <!-- Floating badges -->
+                        <div class="absolute -top-4 -left-4 bg-white rounded-xl shadow-lg px-4 py-3 flex items-center gap-3 animate-on-scroll visible">
+                            <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center">
+                                <i class="fas fa-check-circle text-green-600"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">体系认证</p>
+                                <p class="text-sm font-bold text-primary">ISO 9001 / IATF16949</p>
+                            </div>
+                        </div>
+                        <div class="absolute -bottom-4 -right-4 bg-white rounded-xl shadow-lg px-4 py-3 flex items-center gap-3 animate-on-scroll visible animate-delay-2">
+                            <div class="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center">
+                                <i class="fas fa-certificate text-accent"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400">专业认证</p>
+                                <p class="text-sm font-bold text-primary">六西格玛黑带</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <span class="text-accent font-semibold text-sm uppercase tracking-wider">About Me</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-primary mt-2 mb-4">关于我</h2>
+                <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll animate-delay-1">
+                    <h3 class="text-2xl font-bold text-primary mb-4">跨领域整合 · 系统化思维 · 实效体验</h3>
+                    <p class="text-slate-600 leading-relaxed mb-6">
+                        从制造业生产现场到研发实验室，从跨国集团到创业咨询，我在质量管理领域深耕超过15年。
+                        不仅熟悉 <strong class="text-primary">ISO 9001、VDA 6.3、IATF 16949</strong> 等主流标准，
+                        更擅长将质量管理提升至经营思维层面，实现质量与业务的协同发展。
+                    </p>
+                    <p class="text-slate-600 leading-relaxed mb-8">
+                        我相信，优秀的质量管理不仅是合规与管控，更是推动企业长期增长的核心驱动力。
+                        从基础体系搭建到文化落地的全链条思考，确保每一个方案都具备可执行性和真正的业务价值。
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-start gap-3 p-4 bg-slate-50 rounded-xl">
+                            <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-industry text-accent"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-primary text-sm">制造领域</p>
+                                <p class="text-xs text-slate-500">熟悉生产现场质量管理</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-4 bg-slate-50 rounded-xl">
+                            <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-flask text-blue-600"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-primary text-sm">研发领域</p>
+                                <p class="text-xs text-slate-500">了解产品开发质量管控</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-4 bg-slate-50 rounded-xl">
+                            <div class="w-10 h-10 rounded-lg bg-purple-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-handshake text-purple-600"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-primary text-sm">咨询领域</p>
+                                <p class="text-xs text-slate-500">掌握企业诊断与改进</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-4 bg-slate-50 rounded-xl">
+                            <div class="w-10 h-10 rounded-lg bg-green-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-robot text-green-600"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-primary text-sm">AI工具</p>
+                                <p class="text-xs text-slate-500">AI辅助质量诊断研发</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="animate-on-scroll animate-delay-2">
+                    <div class="bg-gradient-to-br from-primary to-secondary rounded-2xl p-8 text-white relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-40 h-40 bg-accent/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                        <div class="relative">
+                            <h4 class="text-xl font-bold mb-6 flex items-center gap-2">
+                                <i class="fas fa-quote-left text-accent"></i>
+                                核心理念
+                            </h4>
+                            <blockquote class="text-slate-300 leading-relaxed text-lg italic mb-6">
+                                "注重质量工作的实效性与人员体验，推动质量文化落地。让质量理念真正融入日常运营，驱动企业长期增长。"
+                            </blockquote>
+                            <div class="border-t border-slate-600 pt-6">
+                                <p class="text-sm text-slate-400 mb-4">当前聚焦业务</p>
+                                <div class="space-y-3">
+                                    <div class="flex items-center gap-3">
+                                        <i class="fas fa-chart-line text-accent w-5"></i>
+                                        <span class="text-sm">企业诊断与流程优化</span>
+                                    </div>
+                                    <div class="flex items-center gap-3">
+                                        <i class="fas fa-cogs text-accent w-5"></i>
+                                        <span class="text-sm">质量管理体系搭建与认证辅导</span>
+                                    </div>
+                                    <div class="flex items-center gap-3">
+                                        <i class="fas fa-users text-accent w-5"></i>
+                                        <span class="text-sm">质量文化建设与跨部门协作推动</span>
+                                    </div>
+                                    <div class="flex items-center gap-3">
+                                        <i class="fas fa-microchip text-accent w-5"></i>
+                                        <span class="text-sm">AI辅助质量诊断工具研发（预计2027年推出）</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capabilities Section -->
+    <section id="capabilities" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <span class="text-accent font-semibold text-sm uppercase tracking-wider">Core Capabilities</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-primary mt-2 mb-4">核心能力体系</h2>
+                <div class="w-16 h-1 bg-accent mx-auto rounded-full mb-4"></div>
+                <p class="text-slate-500 max-w-2xl mx-auto">从体系搭建到文化落地的全链条服务能力，确保方案的整体性和连贯性</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Capability 1 -->
+                <div class="bg-white rounded-2xl p-8 hover-lift animate-on-scroll animate-delay-1 border border-slate-100">
+                    <div class="w-14 h-14 rounded-2xl bg-accent/10 flex items-center justify-center mb-6">
+                        <i class="fas fa-sitemap text-2xl text-accent"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">质量管理体系</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        熟悉 ISO 9001、IATF 16949、VDA 6.3、TL9000 等主流标准，能搭建合规且实用的体系框架。多次主导从0到1建立体系并通过国际认证。
+                    </p>
+                </div>
+
+                <!-- Capability 2 -->
+                <div class="bg-white rounded-2xl p-8 hover-lift animate-on-scroll animate-delay-2 border border-slate-100">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-search-plus text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">企业诊断与流程优化</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        系统化诊断方法识别流程痛点，提供可落地的优化方案。覆盖研发、供方、生产、售后全流程质量管控。
+                    </p>
+                </div>
+
+                <!-- Capability 3 -->
+                <div class="bg-white rounded-2xl p-8 hover-lift animate-on-scroll animate-delay-3 border border-slate-100">
+                    <div class="w-14 h-14 rounded-2xl bg-purple-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-seedling text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">质量文化建设</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        推动跨部门协作与意识提升，让质量理念真正融入日常运营。设计质量宣传专栏、编制质量月刊、开展全员培训。
+                    </p>
+                </div>
+
+                <!-- Capability 4 -->
+                <div class="bg-white rounded-2xl p-8 hover-lift animate-on-scroll animate-delay-1 border border-slate-100">
+                    <div class="w-14 h-14 rounded-2xl bg-green-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-chalkboard-teacher text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">培训课程开发与讲授</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        根据企业需求定制培训内容，确保针对性强。注重互动性与实操性，拒绝照本宣科。已开发《质量意识提升》《SPC实战应用》等课程。
+                    </p>
+                </div>
+
+                <!-- Capability 5 -->
+                <div class="bg-white rounded-2xl p-8 hover-lift animate-on-scroll animate-delay-2 border border-slate-100 sm:col-span-2 lg:col-span-2">
+                    <div class="flex items-start gap-6">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-100 flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-chess-king text-2xl text-amber-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-primary mb-3">管理哲学与质量方法融合</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                将质量管理提升至经营思维层面，超越单纯的技术视角。实现质量与业务的协同发展，驱动企业长期增长。
+                                从体系到文化的全链条思考，避免碎片化改进导致的反复问题。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <span class="text-accent font-semibold text-sm uppercase tracking-wider">Work Experience</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-primary mt-2 mb-4">工作经历</h2>
+                <div class="w-16 h-1 bg-accent mx-auto rounded-full mb-4"></div>
+                <p class="text-slate-500 max-w-2xl mx-auto">通信 / 汽车电子 / 芯片 / 高端制造 · 跨领域质量管理实战经历</p>
+            </div>
+
+            <div class="relative max-w-4xl mx-auto">
+                <div class="timeline-line"></div>
+
+                <!-- Experience 1 -->
+                <div class="relative mb-12 animate-on-scroll">
+                    <div class="md:flex items-center justify-between">
+                        <div class="hidden md:block w-5/12 text-right pr-8">
+                            <span class="inline-block px-3 py-1 bg-accent/10 text-accent text-sm font-semibold rounded-full mb-2">2024.02 - 至今</span>
+                            <h3 class="text-lg font-bold text-primary">质量培训与咨询顾问</h3>
+                            <p class="text-slate-500 text-sm">某管理咨询有限公司</p>
+                        </div>
+                        <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 w-12 h-12 rounded-full bg-accent border-4 border-white shadow-lg flex items-center justify-center z-10">
+                            <i class="fas fa-briefcase text-white text-sm"></i>
+                        </div>
+                        <div class="pl-16 md:pl-8 md:w-5/12">
+                            <div class="md:hidden mb-2">
+                                <span class="inline-block px-3 py-1 bg-accent/10 text-accent text-sm font-semibold rounded-full mb-2">2024.02 - 至今</span>
+                                <h3 class="text-lg font-bold text-primary">质量培训与咨询顾问</h3>
+                                <p class="text-slate-500 text-sm">上海某管理咨询有限公司</p>
+                            </div>
+                            <div class="bg-slate-50 rounded-xl p-5 border border-slate-100">
+                                <ul class="space-y-2 text-sm text-slate-600">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>为制造业企业提供质量管理体系及核心工具专题培训</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>协助客户开展质量体系现状诊断与差距分析，制定改善路线图</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>设计开发《质量意识提升》《SPC实战应用》等培训课程</span></li>
+                                </ul>
+                                <div class="mt-3 pt-3 border-t border-slate-200">
+                                    <p class="text-xs text-accent font-semibold"><i class="fas fa-trophy mr-1"></i> 主导完成多家制造企业质量体系诊断项目</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="relative mb-12 animate-on-scroll">
+                    <div class="md:flex items-center justify-between">
+                        <div class="hidden md:block w-5/12 text-right pr-8">
+                            <div class="bg-slate-50 rounded-xl p-5 border border-slate-100">
+                                <ul class="space-y-2 text-sm text-slate-600 text-left">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>实现文档全流程线上化，审批效率提升50%</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>参与国家级重点项目投标并以第二名入围</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>起草数项国家/行业标准，成功发布1项</span></li>
+                                </ul>
+                                <div class="mt-3 pt-3 border-t border-slate-200 text-left">
+                                    <p class="text-xs text-accent font-semibold"><i class="fas fa-trophy mr-1"></i> 研究院质量体系建设 + 芯片公司品质部筹建</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 w-12 h-12 rounded-full bg-blue-600 border-4 border-white shadow-lg flex items-center justify-center z-10">
+                            <i class="fas fa-microchip text-white text-sm"></i>
+                        </div>
+                        <div class="pl-16 md:pl-8 md:w-5/12">
+                            <span class="inline-block px-3 py-1 bg-blue-100 text-blue-700 text-sm font-semibold rounded-full mb-2">2020.04 - 2023.11</span>
+                            <h3 class="text-lg font-bold text-primary">质量管理 / 质量经理</h3>
+                            <p class="text-slate-500 text-sm mb-3">浙江省某研究院（双聘）/ 杭州某芯片设计公司</p>
+                            <div class="md:hidden bg-slate-50 rounded-xl p-5 border border-slate-100 mb-3">
+                                <ul class="space-y-2 text-sm text-slate-600">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>实现文档全流程线上化，审批效率提升50%</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>参与国家级重点项目投标并以第二名入围</span></li>
+                                </ul>
+                            </div>
+                            <div class="bg-white rounded-lg p-4 border border-slate-200">
+                                <p class="text-xs font-semibold text-primary mb-2">芯片公司主要成果：</p>
+                                <ul class="space-y-1 text-xs text-slate-600">
+                                    <li>· 从0到1组建质量部，5个月通过ISO9001认证</li>
+                                    <li>· 搭建供应商分级体系，避免潜在损失超<strong class="text-accent">1000万元</strong></li>
+                                    <li>· 主导3款芯片研发质量管控，确保顺利量产上市</li>
+                                    <li>· 建立客诉快速响应机制，响应时效缩至24小时</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 3 -->
+                <div class="relative mb-12 animate-on-scroll">
+                    <div class="md:flex items-center justify-between">
+                        <div class="hidden md:block w-5/12 text-right pr-8">
+                            <span class="inline-block px-3 py-1 bg-purple-100 text-purple-700 text-sm font-semibold rounded-full mb-2">2016.10 - 2019.10</span>
+                            <h3 class="text-lg font-bold text-primary">质量体系管理 / DQE</h3>
+                            <p class="text-slate-500 text-sm">某科技有限公司（吉利集团）</p>
+                        </div>
+                        <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 w-12 h-12 rounded-full bg-purple-600 border-4 border-white shadow-lg flex items-center justify-center z-10">
+                            <i class="fas fa-car text-white text-sm"></i>
+                        </div>
+                        <div class="pl-16 md:pl-8 md:w-5/12">
+                            <div class="md:hidden mb-2">
+                                <span class="inline-block px-3 py-1 bg-purple-100 text-purple-700 text-sm font-semibold rounded-full mb-2">2016.10 - 2019.10</span>
+                                <h3 class="text-lg font-bold text-primary">质量体系管理 / DQE</h3>
+                                <p class="text-slate-500 text-sm">某科技有限公司（吉利集团）</p>
+                            </div>
+                            <div class="bg-slate-50 rounded-xl p-5 border border-slate-100">
+                                <ul class="space-y-2 text-sm text-slate-600">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>1个月内从0到1搭建ISO9001:2015/IATF16949:2016体系</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>负责吉利领克平台多款车型汽车电子新品开发质量管理</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>编制并提交OTS/PPAP报告，配合客户审核</span></li>
+                                </ul>
+                                <div class="mt-3 pt-3 border-t border-slate-200">
+                                    <p class="text-xs text-accent font-semibold"><i class="fas fa-trophy mr-1"></i> 通过审核争取大额订单；完成国际体系认证</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 4 -->
+                <div class="relative mb-12 animate-on-scroll">
+                    <div class="md:flex items-center justify-between">
+                        <div class="hidden md:block w-5/12 text-right pr-8">
+                            <div class="bg-slate-50 rounded-xl p-5 border border-slate-100">
+                                <ul class="space-y-2 text-sm text-slate-600 text-left">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>维护ISO9001/OHSAS18001/ISO14001等体系</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>组建并培育50+跨职能质量团队</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>成功举办世界质量日活动</span></li>
+                                </ul>
+                                <div class="mt-3 pt-3 border-t border-slate-200 text-left">
+                                    <p class="text-xs text-accent font-semibold"><i class="fas fa-trophy mr-1"></i> 通过多体系认证；审核效率显著提升</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 w-12 h-12 rounded-full bg-amber-600 border-4 border-white shadow-lg flex items-center justify-center z-10">
+                            <i class="fas fa-globe-europe text-white text-sm"></i>
+                        </div>
+                        <div class="pl-16 md:pl-8 md:w-5/12">
+                            <span class="inline-block px-3 py-1 bg-amber-100 text-amber-700 text-sm font-semibold rounded-full mb-2">2013.07 - 2016.07</span>
+                            <h3 class="text-lg font-bold text-primary">质量保证</h3>
+                            <p class="text-slate-500 text-sm mb-3">杭州某外商独资公司（法国某集团）</p>
+                            <div class="md:hidden bg-slate-50 rounded-xl p-5 border border-slate-100 mb-3">
+                                <ul class="space-y-2 text-sm text-slate-600">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>维护ISO9001/OHSAS18001/ISO14001等体系</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>组建并培育50+跨职能质量团队</span></li>
+                                </ul>
+                            </div>
+                            <div class="bg-white rounded-lg p-4 border border-slate-200">
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    协调客户审核、集团审核及第三方体系及产品认证（KGS/ASME/压力容器制造许可等）。
+                                    主导世界质量日活动，负责公司质量相关内训。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 5 -->
+                <div class="relative mb-12 animate-on-scroll">
+                    <div class="md:flex items-center justify-between">
+                        <div class="hidden md:block w-5/12 text-right pr-8">
+                            <span class="inline-block px-3 py-1 bg-emerald-100 text-emerald-700 text-sm font-semibold rounded-full mb-2">2010.04 - 2012.10</span>
+                            <h3 class="text-lg font-bold text-primary">海外项目质量管理</h3>
+                            <p class="text-slate-500 text-sm">杭州某上市公司（浙江某上市集团）</p>
+                        </div>
+                        <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 w-12 h-12 rounded-full bg-emerald-600 border-4 border-white shadow-lg flex items-center justify-center z-10">
+                            <i class="fas fa-project-diagram text-white text-sm"></i>
+                        </div>
+                        <div class="pl-16 md:pl-8 md:w-5/12">
+                            <div class="md:hidden mb-2">
+                                <span class="inline-block px-3 py-1 bg-emerald-100 text-emerald-700 text-sm font-semibold rounded-full mb-2">2010.04 - 2012.10</span>
+                                <h3 class="text-lg font-bold text-primary">海外项目质量管理</h3>
+                                <p class="text-slate-500 text-sm">杭州某上市公司（浙江某上市集团）</p>
+                            </div>
+                            <div class="bg-slate-50 rounded-xl p-5 border border-slate-100">
+                                <p class="text-sm text-slate-600 mb-3">
+                                    典型项目：保加利亚/罗马尼亚TPP Maritza East 2电厂湿法脱硫项目
+                                </p>
+                                <ul class="space-y-2 text-sm text-slate-600">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>建立三方沟通机制（公司/意大利专家/欧洲业主）</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>按ITP控制点安排监造工程师开展过程/最终验收</span></li>
+                                </ul>
+                                <div class="mt-3 pt-3 border-t border-slate-200">
+                                    <p class="text-xs text-accent font-semibold"><i class="fas fa-trophy mr-1"></i> 零客户索赔；避免潜在损失超<strong>500万元</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 6 -->
+                <div class="relative mb-12 animate-on-scroll">
+                    <div class="md:flex items-center justify-between">
+                        <div class="hidden md:block w-5/12 text-right pr-8">
+                            <div class="bg-slate-50 rounded-xl p-5 border border-slate-100">
+                                <ul class="space-y-2 text-sm text-slate-600 text-left">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>独立统筹公司质量工作及部门运营</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>维护实施TL9000质量管理体系</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>通过NQA TL9000认证及Verizon TPR9404认证</span></li>
+                                </ul>
+                                <div class="mt-3 pt-3 border-t border-slate-200 text-left">
+                                    <p class="text-xs text-accent font-semibold"><i class="fas fa-trophy mr-1"></i> 新品导入不良率控制在1%以内</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 w-12 h-12 rounded-full bg-rose-600 border-4 border-white shadow-lg flex items-center justify-center z-10">
+                            <i class="fas fa-network-wired text-white text-sm"></i>
+                        </div>
+                        <div class="pl-16 md:pl-8 md:w-5/12">
+                            <span class="inline-block px-3 py-1 bg-rose-100 text-rose-700 text-sm font-semibold rounded-full mb-2">2007.03 - 2010.01</span>
+                            <h3 class="text-lg font-bold text-primary">质量部副经理 / TQM工程师</h3>
+                            <p class="text-slate-500 text-sm mb-3">杭州某外商独资公司（美国某集团）</p>
+                            <div class="md:hidden bg-slate-50 rounded-xl p-5 border border-slate-100 mb-3">
+                                <ul class="space-y-2 text-sm text-slate-600">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>独立统筹公司质量工作及部门运营</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-accent mt-1 text-xs"></i><span>通过NQA TL9000及Verizon产品认证</span></li>
+                                </ul>
+                            </div>
+                            <div class="bg-white rounded-lg p-4 border border-slate-200">
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    从TQM工程师晋升为质量部副经理。在质量经理离职及长期外派期间，
+                                    独立统筹公司质量工作，确保正常运行。建立供应商分级管理体系，组织月度KPI评审会议。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 7 -->
+                <div class="relative animate-on-scroll">
+                    <div class="md:flex items-center justify-between">
+                        <div class="hidden md:block w-5/12 text-right pr-8">
+                            <span class="inline-block px-3 py-1 bg-slate-100 text-slate-700 text-sm font-semibold rounded-full mb-2">2006.07 - 2006.10</span>
+                            <h3 class="text-lg font-bold text-primary">质量工程师</h3>
+                            <p class="text-slate-500 text-sm">浙江某公司（浙江某上市集团）</p>
+                        </div>
+                        <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 w-12 h-12 rounded-full bg-slate-500 border-4 border-white shadow-lg flex items-center justify-center z-10">
+                            <i class="fas fa-mobile-alt text-white text-sm"></i>
+                        </div>
+                        <div class="pl-16 md:pl-8 md:w-5/12">
+                            <div class="md:hidden mb-2">
+                                <span class="inline-block px-3 py-1 bg-slate-100 text-slate-700 text-sm font-semibold rounded-full mb-2">2006.07 - 2006.10</span>
+                                <h3 class="text-lg font-bold text-primary">质量工程师</h3>
+                                <p class="text-slate-500 text-sm">浙江某公司（浙江某上市集团）</p>
+                            </div>
+                            <div class="bg-slate-50 rounded-xl p-5 border border-slate-100">
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    跟踪手机配件新品开发质量，编制PFD/FMEA/QCP等文件并提交客户（Motorola/Nokia）。
+                                    主导客户投诉分析与改进，提交8D报告并跟踪闭环。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <span class="text-accent font-semibold text-sm uppercase tracking-wider">Professional Skills</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-primary mt-2 mb-4">专业技能</h2>
+                <div class="w-16 h-1 bg-accent mx-auto rounded-full mb-4"></div>
+                <p class="text-slate-500 max-w-2xl mx-auto">覆盖质量管理体系、核心工具、软件系统与语言能力的全方位技能矩阵</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Quality Standards -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 animate-on-scroll animate-delay-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center">
+                            <i class="fas fa-certificate text-xl text-accent"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-primary">质量标准体系</h3>
+                            <p class="text-xs text-slate-500">Quality Standards</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 text-sm rounded-lg font-medium hover:bg-accent hover:text-white transition-colors cursor-default">ISO 9001</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 text-sm rounded-lg font-medium hover:bg-accent hover:text-white transition-colors cursor-default">IATF 16949</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 text-sm rounded-lg font-medium hover:bg-accent hover:text-white transition-colors cursor-default">TL9000</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 text-sm rounded-lg font-medium hover:bg-accent hover:text-white transition-colors cursor-default">ISO 14001</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 text-sm rounded-lg font-medium hover:bg-accent hover:text-white transition-colors cursor-default">ISO 45001</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 text-sm rounded-lg font-medium hover:bg-accent hover:text-white transition-colors cursor-default">VDA 6.3</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 text-sm rounded-lg font-medium hover:bg-accent hover:text-white transition-colors cursor-default">CE</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-700 text-sm rounded-lg font-medium hover:bg-accent hover:text-white transition-colors cursor-default">Agile</span>
+                    </div>
+                </div>
+
+                <!-- Quality Tools -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 animate-on-scroll animate-delay-2">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center">
+                            <i class="fas fa-tools text-xl text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-primary">质量核心工具</h3>
+                            <p class="text-xs text-slate-500">Quality Tools</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm rounded-lg font-medium">7QC工具</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm rounded-lg font-medium">8D报告</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm rounded-lg font-medium">APQP</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm rounded-lg font-medium">FMEA</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm rounded-lg font-medium">SPC</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm rounded-lg font-medium">MSA</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm rounded-lg font-medium">PPAP</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm rounded-lg font-medium">六西格玛</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm rounded-lg font-medium">DOE</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm rounded-lg font-medium">MINITAB</span>
+                    </div>
+                </div>
+
+                <!-- Software -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 animate-on-scroll animate-delay-3">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center">
+                            <i class="fas fa-laptop-code text-xl text-purple-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-primary">软件系统</h3>
+                            <p class="text-xs text-slate-500">Software Systems</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-purple-50 text-purple-700 text-sm rounded-lg font-medium">MINITAB</span>
+                        <span class="px-3 py-1.5 bg-purple-50 text-purple-700 text-sm rounded-lg font-medium">QMS</span>
+                        <span class="px-3 py-1.5 bg-purple-50 text-purple-700 text-sm rounded-lg font-medium">DCC</span>
+                        <span class="px-3 py-1.5 bg-purple-50 text-purple-700 text-sm rounded-lg font-medium">OA</span>
+                        <span class="px-3 py-1.5 bg-purple-50 text-purple-700 text-sm rounded-lg font-medium">PLM</span>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-100 animate-on-scroll animate-delay-4">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center">
+                            <i class="fas fa-language text-xl text-green-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-primary">语言能力</h3>
+                            <p class="text-xs text-slate-500">Languages</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="text-sm font-medium text-slate-700">中文（母语）</span>
+                                <span class="text-xs text-slate-500">Native</span>
+                            </div>
+                            <div class="h-2 bg-slate-100 rounded-full overflow-hidden">
+                                <div class="skill-bar-fill h-full bg-primary rounded-full" style="--target-width: 100%" data-width="100"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="text-sm font-medium text-slate-700">英文（工作语言 · 流利听说读写）</span>
+                                <span class="text-xs text-slate-500">Professional</span>
+                            </div>
+                            <div class="h-2 bg-slate-100 rounded-full overflow-hidden">
+                                <div class="skill-bar-fill h-full bg-blue-600 rounded-full" style="--target-width: 90%" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="text-sm font-medium text-slate-700">日语 / 法语 / 德语 / 梵文</span>
+                                <span class="text-xs text-slate-500">Entry Level</span>
+                            </div>
+                            <div class="h-2 bg-slate-100 rounded-full overflow-hidden">
+                                <div class="skill-bar-fill h-full bg-slate-400 rounded-full" style="--target-width: 25%" data-width="25"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <span class="text-accent font-semibold text-sm uppercase tracking-wider">Certifications</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-primary mt-2 mb-4">核心资质认证</h2>
+                <div class="w-16 h-1 bg-accent mx-auto rounded-full mb-4"></div>
+                <p class="text-slate-500 max-w-2xl mx-auto">持续学习，专业成长——从体系标准到经营维度的全方位认证</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cert 1 -->
+                <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-100 hover-lift animate-on-scroll animate-delay-1 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-accent/5 rounded-full -translate-y-1/2 translate-x-1/2 transition-transform group-hover:scale-150"></div>
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-colors">
+                            <i class="fas fa-award text-accent group-hover:text-white text-xl transition-colors"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-primary mb-1">国际注册质量总监</h3>
+                        <p class="text-sm text-slate-500 mb-2">American Quality Institute</p>
+                        <span class="inline-block px-2 py-0.5 bg-accent/10 text-accent text-xs font-semibold rounded">2021</span>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-100 hover-lift animate-on-scroll animate-delay-2 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-accent/5 rounded-full -translate-y-1/2 translate-x-1/2 transition-transform group-hover:scale-150"></div>
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-colors">
+                            <i class="fas fa-coins text-accent group-hover:text-white text-xl transition-colors"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-primary mb-1">国际注册质量成本推进师</h3>
+                        <p class="text-sm text-slate-500 mb-2">American Quality Institute</p>
+                        <span class="inline-block px-2 py-0.5 bg-accent/10 text-accent text-xs font-semibold rounded">2021</span>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-100 hover-lift animate-on-scroll animate-delay-3 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-accent/5 rounded-full -translate-y-1/2 translate-x-1/2 transition-transform group-hover:scale-150"></div>
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-colors">
+                            <i class="fas fa-ribbon text-accent group-hover:text-white text-xl transition-colors"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-primary mb-1">六西格玛黑带</h3>
+                        <p class="text-sm text-slate-500 mb-2">中国质量协会 · 考试合格</p>
+                        <span class="inline-block px-2 py-0.5 bg-accent/10 text-accent text-xs font-semibold rounded">2020</span>
+                    </div>
+                </div>
+
+                <!-- Cert 4 -->
+                <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-100 hover-lift animate-on-scroll animate-delay-1 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-blue-500/5 rounded-full -translate-y-1/2 translate-x-1/2 transition-transform group-hover:scale-150"></div>
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-4 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                            <i class="fas fa-car text-blue-600 group-hover:text-white text-xl transition-colors"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-primary mb-1">IATF16949:2016 内审员</h3>
+                        <p class="text-sm text-slate-500 mb-2">TUV</p>
+                        <span class="inline-block px-2 py-0.5 bg-blue-100 text-blue-700 text-xs font-semibold rounded">2023 / 2017</span>
+                    </div>
+                </div>
+
+                <!-- Cert 5 -->
+                <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-100 hover-lift animate-on-scroll animate-delay-2 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-blue-500/5 rounded-full -translate-y-1/2 translate-x-1/2 transition-transform group-hover:scale-150"></div>
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-4 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                            <i class="fas fa-clipboard-check text-blue-600 group-hover:text-white text-xl transition-colors"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-primary mb-1">ISO9001/QMS 国家注册审核员</h3>
+                        <p class="text-sm text-slate-500 mb-2">CCAA · 考试合格</p>
+                        <span class="inline-block px-2 py-0.5 bg-blue-100 text-blue-700 text-xs font-semibold rounded">2010</span>
+                    </div>
+                </div>
+
+                <!-- Cert 6 -->
+                <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-100 hover-lift animate-on-scroll animate-delay-3 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-green-500/5 rounded-full -translate-y-1/2 translate-x-1/2 transition-transform group-hover:scale-150"></div>
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors">
+                            <i class="fas fa-phone-alt text-green-600 group-hover:text-white text-xl transition-colors"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-primary mb-1">TL9000 内审员</h3>
+                        <p class="text-sm text-slate-500 mb-2">香港品质保证局 / 深圳国信认证</p>
+                        <span class="inline-block px-2 py-0.5 bg-green-100 text-green-700 text-xs font-semibold rounded">2009 / 2008</span>
+                    </div>
+                </div>
+
+                <!-- Cert 7 -->
+                <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-100 hover-lift animate-on-scroll animate-delay-1 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-emerald-500/5 rounded-full -translate-y-1/2 translate-x-1/2 transition-transform group-hover:scale-150"></div>
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 flex items-center justify-center mb-4 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                            <i class="fas fa-leaf text-emerald-600 group-hover:text-white text-xl transition-colors"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-primary mb-1">ISO14001 / OHSAS18001 内审员</h3>
+                        <p class="text-sm text-slate-500 mb-2">中安质环</p>
+                        <span class="inline-block px-2 py-0.5 bg-emerald-100 text-emerald-700 text-xs font-semibold rounded">2014</span>
+                    </div>
+                </div>
+
+                <!-- Cert 8 -->
+                <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-100 hover-lift animate-on-scroll animate-delay-2 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-purple-500/5 rounded-full -translate-y-1/2 translate-x-1/2 transition-transform group-hover:scale-150"></div>
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center mb-4 group-hover:bg-purple-600 group-hover:text-white transition-colors">
+                            <i class="fas fa-user-tie text-purple-600 group-hover:text-white text-xl transition-colors"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-primary mb-1">中级质量工程师</h3>
+                        <p class="text-sm text-slate-500 mb-2">中国人力资源和社会保障部</p>
+                        <span class="inline-block px-2 py-0.5 bg-purple-100 text-purple-700 text-xs font-semibold rounded">2008</span>
+                    </div>
+                </div>
+
+                <!-- Cert 9 -->
+                <div class="group bg-slate-50 rounded-2xl p-6 border border-slate-100 hover-lift animate-on-scroll animate-delay-3 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-20 h-20 bg-orange-500/5 rounded-full -translate-y-1/2 translate-x-1/2 transition-transform group-hover:scale-150"></div>
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-xl bg-orange-100 flex items-center justify-center mb-4 group-hover:bg-orange-600 group-hover:text-white transition-colors">
+                            <i class="fas fa-hard-hat text-orange-600 group-hover:text-white text-xl transition-colors"></i>
+                        </div>
+                        <h3 class="text-base font-bold text-primary mb-1">中级工程师</h3>
+                        <p class="text-sm text-slate-500 mb-2">劳动局评估</p>
+                        <span class="inline-block px-2 py-0.5 bg-orange-100 text-orange-700 text-xs font-semibold rounded">2014</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Awards Section -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Education -->
+                <div>
+                    <div class="mb-10 animate-on-scroll">
+                        <span class="text-accent font-semibold text-sm uppercase tracking-wider">Education</span>
+                        <h2 class="text-3xl font-bold text-primary mt-2 mb-4">教育背景</h2>
+                        <div class="w-16 h-1 bg-accent rounded-full"></div>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="bg-white rounded-2xl p-6 border border-slate-100 hover-lift animate-on-scroll animate-delay-1">
+                            <div class="flex items-start gap-4">
+                                <div class="w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-graduation-cap text-2xl text-accent"></i>
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-2 mb-1">
+                                        <h3 class="text-lg font-bold text-primary">浙江大学</h3>
+                                        <span class="px-2 py-0.5 bg-accent/10 text-accent text-xs font-semibold rounded">硕士</span>
+                                    </div>
+                                    <p class="text-sm text-slate-500 mb-1">材料科学与工程</p>
+                                    <p class="text-xs text-slate-400">2004.09 - 2006.07</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-2xl p-6 border border-slate-100 hover-lift animate-on-scroll animate-delay-2">
+                            <div class="flex items-start gap-4">
+                                <div class="w-14 h-14 rounded-xl bg-slate-100 flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-university text-2xl text-slate-500"></i>
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-2 mb-1">
+                                        <h3 class="text-lg font-bold text-primary">某某大学</h3>
+                                        <span class="px-2 py-0.5 bg-slate-100 text-slate-600 text-xs font-semibold rounded">学士</span>
+                                    </div>
+                                    <p class="text-sm text-slate-500 mb-1">金属材料科学与工程</p>
+                                    <p class="text-xs text-slate-400">2000.09 - 2004.07</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Awards -->
+                <div>
+                    <div class="mb-10 animate-on-scroll">
+                        <span class="text-accent font-semibold text-sm uppercase tracking-wider">Honors</span>
+                        <h2 class="text-3xl font-bold text-primary mt-2 mb-4">荣誉奖项</h2>
+                        <div class="w-16 h-1 bg-accent rounded-full"></div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-white rounded-xl p-5 border border-slate-100 flex items-start gap-4 animate-on-scroll animate-delay-1">
+                            <div class="w-10 h-10 rounded-lg bg-yellow-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-medal text-yellow-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary text-sm">校级优秀毕业生 / 院优秀团干</h4>
+                                <p class="text-xs text-slate-500 mt-1">多次单项奖学金及校运动会奖项</p>
+                                <span class="text-xs text-slate-400">2000 - 2006</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-xl p-5 border border-slate-100 flex items-start gap-4 animate-on-scroll animate-delay-2">
+                            <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-star text-accent"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary text-sm">多次荣获 "优秀员工"</h4>
+                                <p class="text-xs text-slate-500 mt-1">项目节点奖、最佳BSV贡献者</p>
+                                <span class="text-xs text-slate-400">2006 - 2023</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-br from-primary to-secondary rounded-xl p-5 text-white animate-on-scroll animate-delay-3">
+                            <div class="flex items-center gap-3 mb-3">
+                                <i class="fas fa-trophy text-accent text-xl"></i>
+                                <h4 class="font-bold">核心成就亮点</h4>
+                            </div>
+                            <ul class="space-y-2 text-sm text-slate-300">
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check-circle text-accent mt-0.5 text-xs"></i>
+                                    <span>避免潜在质量损失累计超 <strong class="text-white">1500万元</strong></span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check-circle text-accent mt-0.5 text-xs"></i>
+                                    <span>主导通过 <strong class="text-white">NQA / BV / TUV</strong> 等国际认证</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check-circle text-accent mt-0.5 text-xs"></i>
+                                    <span>从0到1搭建 <strong class="text-white">5+</strong> 家企业质量管理体系</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-check-circle text-accent mt-0.5 text-xs"></i>
+                                    <span>组建并培养 <strong class="text-white">50+</strong> 人跨职能质量团队</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="animate-on-scroll">
+                <span class="text-accent font-semibold text-sm uppercase tracking-wider">Contact</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-primary mt-2 mb-4">期待与您合作</h2>
+                <div class="w-16 h-1 bg-accent mx-auto rounded-full mb-6"></div>
+                <p class="text-slate-500 mb-10 max-w-xl mx-auto">
+                    无论您需要质量管理体系搭建、流程优化诊断，还是质量文化建设咨询，
+                    我都将基于多年实战经验，为您提供专业、实效、可落地的解决方案。
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-6 mb-10">
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 animate-on-scroll animate-delay-1">
+                    <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-map-marker-alt text-xl text-accent"></i>
+                    </div>
+                    <h4 class="font-semibold text-primary mb-1">工作地点</h4>
+                    <p class="text-sm text-slate-500">浙江省杭州市</p>
+                </div>
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 animate-on-scroll animate-delay-2">
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-building text-xl text-blue-600"></i>
+                    </div>
+                    <h4 class="font-semibold text-primary mb-1">所属公司</h4>
+                    <p class="text-sm text-slate-500">杭州爱奕达信息科技有限公司</p>
+                </div>
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 animate-on-scroll animate-delay-3">
+                    <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user-check text-xl text-green-600"></i>
+                    </div>
+                    <h4 class="font-semibold text-primary mb-1">专业身份</h4>
+                    <p class="text-sm text-slate-500">质量管理顾问 / 创始人</p>
+                </div>
+            </div>
+
+            <div class="animate-on-scroll animate-delay-4">
+                <a href="#hero" class="inline-flex items-center gap-2 px-8 py-4 bg-accent hover:bg-accentDark text-white font-semibold rounded-xl transition-colors shadow-lg shadow-accent/25">
+                    <i class="fas fa-arrow-up"></i>
+                    <span>回到顶部</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="text-center md:text-left">
+                    <p class="text-sm text-slate-400">
+                         2024 王乐天（Aida）. 保留所有权利.
+                    </p>
+                    <p class="text-xs text-slate-500 mt-1">
+                        杭州爱奕达信息科技有限公司 | 质量管理咨询 · 体系搭建 · 流程优化 · 质量文化
+                    </p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span class="text-xs text-slate-500">Made with</span>
+                    <i class="fas fa-heart text-accent text-xs"></i>
+                    <span class="text-xs text-slate-500">by Aida</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="no-print fixed bottom-6 right-6 w-12 h-12 bg-accent hover:bg-accentDark text-white rounded-full shadow-lg flex items-center justify-center transition-all duration-300 opacity-0 translate-y-10 z-40">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Scroll animations with IntersectionObserver
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    
+                    // Animate skill bars when visible
+                    const skillBars = entry.target.querySelectorAll('.skill-bar-fill');
+                    skillBars.forEach(bar => {
+                        setTimeout(() => bar.classList.add('active'), 300);
+                    });
+                    
+                    // Animate counters when visible
+                    const counters = entry.target.querySelectorAll('.stat-number[data-target]');
+                    counters.forEach(counter => animateCounter(counter));
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+        // Counter animation
+        function animateCounter(el) {
+            if (el.dataset.animated) return;
+            el.dataset.animated = 'true';
+            const target = parseInt(el.dataset.target);
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+            
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    el.textContent = target + '+';
+                    clearInterval(timer);
+                } else {
+                    el.textContent = Math.floor(current);
+                }
+            }, 16);
+        }
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            // Navbar background
+            if (currentScroll > 50) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+            
+            // Active nav link
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (currentScroll >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+            
+            // Back to top button
+            const backToTop = document.getElementById('back-to-top');
+            if (currentScroll > 500) {
+                backToTop.classList.remove('opacity-0', 'translate-y-10');
+            } else {
+                backToTop.classList.add('opacity-0', 'translate-y-10');
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // Back to top
+        document.getElementById('back-to-top').addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Trigger hero stats animation on load
+        window.addEventListener('load', () => {
+            document.querySelectorAll('#hero .stat-number[data-target]').forEach(counter => {
+                animateCounter(counter);
+            });
+        });
+    </script>
+</body>
+</html>
